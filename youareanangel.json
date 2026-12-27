@@ -24,7 +24,7 @@
       "#7B00FF"
     ],
     "INTERACTIVE_HOVER": [
-      "#280061"
+      "#090014"
     ],
     "CHANNELS_DEFAULT": [
       "#FFFFFF"
@@ -256,8 +256,8 @@
     "PRIMARY_360": "#7B00FF",
     "PRIMARY_500": "#7B00FF",
     "PRIMARY_530": "#7B00FF",
-    "BRAND_560": "#280061",
-    "PRIMARY_400": "#280061",
+    "BRAND_560": "#090014",
+    "PRIMARY_400": "#090014",
     "PLUM_9": "#FFFFFF",
     "PLUM_10": "#FFFFFF",
     "PLUM_11": "#FFFFFF",
@@ -309,7 +309,7 @@
   "spec": 2,
   "background": {
     "url": "https://cdn.discordapp.com/attachments/1586216346780434502/1586793090973438113/19aa0c0c42e13a89d37ad858e762e52b.1000x1000x1.png?ex=6b3297ba&is=6b31463a&hm=cf3d6780384554d80f31994782eabeed7d6921749bab0219bd489c8ceece9926&",
-    "alpha": 0.5,
+    "alpha": 0.19,
     "size": "cover",
     "position": "center"
   }
